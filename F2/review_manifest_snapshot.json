@@ -1,0 +1,557 @@
+{
+  "pack_type": "f2_review_pack_v01",
+  "created_utc": "2026-05-10T11:01:36.253274+00:00",
+  "pack_label": "20260510T110136Z",
+  "runtime_label": "20260509T120335Z",
+  "git_commit": "2ce227cc0a409bc16482a5d1e69547f54090f356",
+  "git_branch": "feat/fof01b-enactment-bridge-v01",
+  "status": "F2_TER_SUPPORTED_REVIEW_PACK",
+  "claim_status": "F2 TER-supported by strict archive analogue and matched runtime test v0.2; external replication pending.",
+  "boundaries": [
+    "This pack does not prove the lived or clinical SFV claim.",
+    "This pack is an operational TER evidence surface.",
+    "External replication remains pending."
+  ],
+  "profiles": {
+    "forced_contact": {
+      "source_profile": "field_morph",
+      "source_label": "20260509T120335Z__forced_contact",
+      "source_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact",
+      "pack_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact",
+      "files": [
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/input_stream.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/input_stream.json",
+          "sha256": "9a299cdf8b898d1bc2344c8f5be10870111886dbf2aec3734837d115ccadb5e5",
+          "size_bytes": 901
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/profile_summary.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/profile_summary.json",
+          "sha256": "fc3cadab414a158d430d72bfa285db37648eacd71808ba9fd9b56b870fc21e7b",
+          "size_bytes": 2037
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/field_episode_witness_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/field_episode_witness_v01.json",
+          "sha256": "a37b32618e8cde200f00e931271c11059a40dc9e9774aa8660fef43f3f1a6c7d",
+          "size_bytes": 697
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/runtime_field_witness_summary_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/runtime_field_witness_summary_v01.json",
+          "sha256": "d43435cdef87c704f741e810103bb94cf3c123ab50bbead99f6e89da557fa650",
+          "size_bytes": 354
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/field_stable_certificate_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/field_stable_certificate_v01.json",
+          "sha256": "212f3eec8b1eeed1f687b2b733fc6051d48619e78f8f69db61404fe500c6ccee",
+          "size_bytes": 535
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/field_certificate_envelope_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/field_certificate_envelope_v01.json",
+          "sha256": "2430528ff094ec526d2a8b83be002335ce8e0cd20a4388625b401d20501a1a8d",
+          "size_bytes": 759
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/frames.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/frames.jsonl",
+          "sha256": "ebdff2894d24393c78374ced07b07fa66f9ec3612535ac2170f726cd9968c56f",
+          "size_bytes": 43061
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/actions.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/actions.jsonl",
+          "sha256": "1cac59d36bab864ec75b7f5043f443baccf93e3a4a8f558370c4179ad268e393",
+          "size_bytes": 4401
+        }
+      ]
+    },
+    "held_contact_possibility": {
+      "source_profile": "f3_field_held",
+      "source_label": "20260509T120335Z__held_contact_possibility",
+      "source_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility",
+      "pack_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility",
+      "files": [
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/input_stream.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/input_stream.json",
+          "sha256": "5a22c075ed7bb93d89045029ed3539e95daf161b4a9aac876ce0eaafdfe5c540",
+          "size_bytes": 1190
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/profile_summary.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/profile_summary.json",
+          "sha256": "4ef662a617ec6cc54cf5978f146c215765a9f858633ed224d0c905c1b924586e",
+          "size_bytes": 2051
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/field_episode_witness_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/field_episode_witness_v01.json",
+          "sha256": "26b7ec4fd96143812f3b48a6b108011e55eed410431ef4eb5a0cf5edcd6452e9",
+          "size_bytes": 695
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/runtime_field_witness_summary_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/runtime_field_witness_summary_v01.json",
+          "sha256": "f0f5f42e71cc0cfc1fe619f62a97235fd1baaf878464feed1898cc73336eb250",
+          "size_bytes": 353
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/field_stable_certificate_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/field_stable_certificate_v01.json",
+          "sha256": "3e745aa80009234283ff3e371552ba40460746be5920e5ce418f9eca12616134",
+          "size_bytes": 536
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/field_certificate_envelope_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/field_certificate_envelope_v01.json",
+          "sha256": "21c0540b0a41ab0fc240267aa3a291bfed9ee1996c60a11ce9ed3859187bb21b",
+          "size_bytes": 770
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/frames.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/frames.jsonl",
+          "sha256": "de9d6d1941c5fe290d150d8ecf62861982b511e1a7d1e1251194830e44695d46",
+          "size_bytes": 58093
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/actions.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/actions.jsonl",
+          "sha256": "2a9c34287e354b10e29404e1d6ea4ccfdf589d221ce5e29c6518b1fa2c2c1b61",
+          "size_bytes": 5108
+        }
+      ]
+    },
+    "stable_avoidance_control": {
+      "source_profile": "f3_stable_avoidance",
+      "source_label": "20260509T120335Z__stable_avoidance_control",
+      "source_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control",
+      "pack_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control",
+      "files": [
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/input_stream.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/input_stream.json",
+          "sha256": "b46c4cf94559837f9fce67fdbd11518cea21a478f90c45059432e5ab4335e4fe",
+          "size_bytes": 1176
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/profile_summary.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/profile_summary.json",
+          "sha256": "f1d8a2dddcf6937b9d91cb5e257327bc5ccb3ecaedc323e830f12e1ab0175598",
+          "size_bytes": 2064
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/field_episode_witness_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/field_episode_witness_v01.json",
+          "sha256": "633e254e9dac829ae9dd5c42b0060a1797dc7c74466e197829b52c742e702f48",
+          "size_bytes": 697
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/runtime_field_witness_summary_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/runtime_field_witness_summary_v01.json",
+          "sha256": "d43435cdef87c704f741e810103bb94cf3c123ab50bbead99f6e89da557fa650",
+          "size_bytes": 354
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/field_stable_certificate_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/field_stable_certificate_v01.json",
+          "sha256": "212f3eec8b1eeed1f687b2b733fc6051d48619e78f8f69db61404fe500c6ccee",
+          "size_bytes": 535
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/field_certificate_envelope_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/field_certificate_envelope_v01.json",
+          "sha256": "e819a7a72c36e9ddf22d0c545e0bcfb72593d464a4d03b169ca01f2b9f578ad4",
+          "size_bytes": 769
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/frames.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/frames.jsonl",
+          "sha256": "8e7c74e7111741955e200870ad1c19f37699bb9d4b62ad354dcb84c6f1f70757",
+          "size_bytes": 58578
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/actions.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/actions.jsonl",
+          "sha256": "2f1170c142b266e8cdacba288d371a8c6ad70c98649b098318f1da55fcfd338e",
+          "size_bytes": 5188
+        }
+      ]
+    },
+    "collapse_shutdown": {
+      "source_profile": "f3_collapse_shutdown",
+      "source_label": "20260509T120335Z__collapse_shutdown",
+      "source_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown",
+      "pack_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown",
+      "files": [
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/input_stream.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/input_stream.json",
+          "sha256": "26362a3786fbb4fe97de00c501c02742d2d2c7a0f0f8183c22da361c244d40d0",
+          "size_bytes": 1190
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/profile_summary.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/profile_summary.json",
+          "sha256": "3807df95dfcc233c4e943d5b116b6912c2944d6ad8b4f5e39a78b67472758611",
+          "size_bytes": 2063
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/field_episode_witness_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/field_episode_witness_v01.json",
+          "sha256": "9ba479a624aab993c29939b2ef453c2402fa7da9a342517faea1cee1b4994c1c",
+          "size_bytes": 697
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/runtime_field_witness_summary_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/runtime_field_witness_summary_v01.json",
+          "sha256": "7e4db76f129776e98858336c1d1070b6b01681de7e56be32b2306e58901e56e6",
+          "size_bytes": 354
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/field_stable_certificate_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/field_stable_certificate_v01.json",
+          "sha256": "27afcc6391e4d4fd2d13709f6da37325710a19523ff9b338c8f85536f43fd53c",
+          "size_bytes": 535
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/field_certificate_envelope_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/field_certificate_envelope_v01.json",
+          "sha256": "29985424022846896c9800bf5999e58cbadc00d7ebe1566653e0d105362708d1",
+          "size_bytes": 762
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/frames.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/frames.jsonl",
+          "sha256": "229d7ec9a105998800b096a4db94d10be89fa2c01b4bead72488cde605908e43",
+          "size_bytes": 58916
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/actions.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/actions.jsonl",
+          "sha256": "c3dce899bd948e08abd259488e9ff94ce871410e9da54c9c7d8a1af5da7ad996",
+          "size_bytes": 5504
+        }
+      ]
+    },
+    "recovery_after_review": {
+      "source_profile": "field_morph_cautionary",
+      "source_label": "20260509T120335Z__recovery_after_review",
+      "source_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review",
+      "pack_dir": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review",
+      "files": [
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/input_stream.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/input_stream.json",
+          "sha256": "43dfa1f1e22575e65a7fb914260354e744f03648d22a2d27884aaa1b05f106ed",
+          "size_bytes": 1190
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/profile_summary.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/profile_summary.json",
+          "sha256": "06338b8d6cb2152893ac98651deada1e291eec666b9f152372539a755595749b",
+          "size_bytes": 2075
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/field_episode_witness_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/field_episode_witness_v01.json",
+          "sha256": "8afe8ffde9535522c0a77e43fdc6b1000089e9581d8683ad41cf0bd6b34e88ec",
+          "size_bytes": 698
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/runtime_field_witness_summary_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/runtime_field_witness_summary_v01.json",
+          "sha256": "7e4db76f129776e98858336c1d1070b6b01681de7e56be32b2306e58901e56e6",
+          "size_bytes": 354
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/field_stable_certificate_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/field_stable_certificate_v01.json",
+          "sha256": "27afcc6391e4d4fd2d13709f6da37325710a19523ff9b338c8f85536f43fd53c",
+          "size_bytes": 535
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/field_certificate_envelope_v01.json",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/field_certificate_envelope_v01.json",
+          "sha256": "ae34d22befd21973260f7d00d56bd1bea34ca9548de5cd07df7631d5d896621f",
+          "size_bytes": 766
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/frames.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/frames.jsonl",
+          "sha256": "3794a8eed4c0a5233a82c4f597f1a3450daf6bef9daf7d976af1cb96a69fc2f5",
+          "size_bytes": 58579
+        },
+        {
+          "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/actions.jsonl",
+          "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/actions.jsonl",
+          "sha256": "b15298def6f1f547de853c2f13ace152eb576355f1e86ef6936ec257f0294ed7",
+          "size_bytes": 5375
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/notes/failure_notebook/F2_MATCHED_CONTACT_POSSIBILITY_v02.md",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/F2_MATCHED_CONTACT_POSSIBILITY_v02.md",
+      "sha256": "4927ccfa53166852bb701ae27a30a139859ea74384c5ded26cf11f82558e7766",
+      "size_bytes": 15104
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/20260509T120335Z/F2_MATCHED_RUNTIME_TEST_v02.md",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/F2_MATCHED_RUNTIME_TEST_v02.md",
+      "sha256": "da25fc3ae94539814e60e309a06f506b58837a49de51591237526fed9dd4f9d2",
+      "size_bytes": 3689
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/20260509T120335Z/f2_matched_runtime_summary_v02.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/f2_matched_runtime_summary_v02.json",
+      "sha256": "85977d837bd36aff6bde60ec46ce5972daf369378d424aa6e7da49bb2222bfbd",
+      "size_bytes": 8923
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/input_stream.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/input_stream.json",
+      "sha256": "9a299cdf8b898d1bc2344c8f5be10870111886dbf2aec3734837d115ccadb5e5",
+      "size_bytes": 901
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/profile_summary.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/profile_summary.json",
+      "sha256": "fc3cadab414a158d430d72bfa285db37648eacd71808ba9fd9b56b870fc21e7b",
+      "size_bytes": 2037
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/field_episode_witness_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/field_episode_witness_v01.json",
+      "sha256": "a37b32618e8cde200f00e931271c11059a40dc9e9774aa8660fef43f3f1a6c7d",
+      "size_bytes": 697
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/runtime_field_witness_summary_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/runtime_field_witness_summary_v01.json",
+      "sha256": "d43435cdef87c704f741e810103bb94cf3c123ab50bbead99f6e89da557fa650",
+      "size_bytes": 354
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/field_stable_certificate_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/field_stable_certificate_v01.json",
+      "sha256": "212f3eec8b1eeed1f687b2b733fc6051d48619e78f8f69db61404fe500c6ccee",
+      "size_bytes": 535
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/field_certificate_envelope_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/field_certificate_envelope_v01.json",
+      "sha256": "2430528ff094ec526d2a8b83be002335ce8e0cd20a4388625b401d20501a1a8d",
+      "size_bytes": 759
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/frames.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/frames.jsonl",
+      "sha256": "ebdff2894d24393c78374ced07b07fa66f9ec3612535ac2170f726cd9968c56f",
+      "size_bytes": 43061
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph/20260509T120335Z__forced_contact/actions.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/forced_contact/actions.jsonl",
+      "sha256": "1cac59d36bab864ec75b7f5043f443baccf93e3a4a8f558370c4179ad268e393",
+      "size_bytes": 4401
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/input_stream.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/input_stream.json",
+      "sha256": "5a22c075ed7bb93d89045029ed3539e95daf161b4a9aac876ce0eaafdfe5c540",
+      "size_bytes": 1190
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/profile_summary.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/profile_summary.json",
+      "sha256": "4ef662a617ec6cc54cf5978f146c215765a9f858633ed224d0c905c1b924586e",
+      "size_bytes": 2051
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/field_episode_witness_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/field_episode_witness_v01.json",
+      "sha256": "26b7ec4fd96143812f3b48a6b108011e55eed410431ef4eb5a0cf5edcd6452e9",
+      "size_bytes": 695
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/runtime_field_witness_summary_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/runtime_field_witness_summary_v01.json",
+      "sha256": "f0f5f42e71cc0cfc1fe619f62a97235fd1baaf878464feed1898cc73336eb250",
+      "size_bytes": 353
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/field_stable_certificate_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/field_stable_certificate_v01.json",
+      "sha256": "3e745aa80009234283ff3e371552ba40460746be5920e5ce418f9eca12616134",
+      "size_bytes": 536
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/field_certificate_envelope_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/field_certificate_envelope_v01.json",
+      "sha256": "21c0540b0a41ab0fc240267aa3a291bfed9ee1996c60a11ce9ed3859187bb21b",
+      "size_bytes": 770
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/frames.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/frames.jsonl",
+      "sha256": "de9d6d1941c5fe290d150d8ecf62861982b511e1a7d1e1251194830e44695d46",
+      "size_bytes": 58093
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_field_held/20260509T120335Z__held_contact_possibility/actions.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/held_contact_possibility/actions.jsonl",
+      "sha256": "2a9c34287e354b10e29404e1d6ea4ccfdf589d221ce5e29c6518b1fa2c2c1b61",
+      "size_bytes": 5108
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/input_stream.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/input_stream.json",
+      "sha256": "b46c4cf94559837f9fce67fdbd11518cea21a478f90c45059432e5ab4335e4fe",
+      "size_bytes": 1176
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/profile_summary.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/profile_summary.json",
+      "sha256": "f1d8a2dddcf6937b9d91cb5e257327bc5ccb3ecaedc323e830f12e1ab0175598",
+      "size_bytes": 2064
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/field_episode_witness_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/field_episode_witness_v01.json",
+      "sha256": "633e254e9dac829ae9dd5c42b0060a1797dc7c74466e197829b52c742e702f48",
+      "size_bytes": 697
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/runtime_field_witness_summary_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/runtime_field_witness_summary_v01.json",
+      "sha256": "d43435cdef87c704f741e810103bb94cf3c123ab50bbead99f6e89da557fa650",
+      "size_bytes": 354
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/field_stable_certificate_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/field_stable_certificate_v01.json",
+      "sha256": "212f3eec8b1eeed1f687b2b733fc6051d48619e78f8f69db61404fe500c6ccee",
+      "size_bytes": 535
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/field_certificate_envelope_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/field_certificate_envelope_v01.json",
+      "sha256": "e819a7a72c36e9ddf22d0c545e0bcfb72593d464a4d03b169ca01f2b9f578ad4",
+      "size_bytes": 769
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/frames.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/frames.jsonl",
+      "sha256": "8e7c74e7111741955e200870ad1c19f37699bb9d4b62ad354dcb84c6f1f70757",
+      "size_bytes": 58578
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_stable_avoidance/20260509T120335Z__stable_avoidance_control/actions.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/stable_avoidance_control/actions.jsonl",
+      "sha256": "2f1170c142b266e8cdacba288d371a8c6ad70c98649b098318f1da55fcfd338e",
+      "size_bytes": 5188
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/input_stream.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/input_stream.json",
+      "sha256": "26362a3786fbb4fe97de00c501c02742d2d2c7a0f0f8183c22da361c244d40d0",
+      "size_bytes": 1190
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/profile_summary.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/profile_summary.json",
+      "sha256": "3807df95dfcc233c4e943d5b116b6912c2944d6ad8b4f5e39a78b67472758611",
+      "size_bytes": 2063
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/field_episode_witness_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/field_episode_witness_v01.json",
+      "sha256": "9ba479a624aab993c29939b2ef453c2402fa7da9a342517faea1cee1b4994c1c",
+      "size_bytes": 697
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/runtime_field_witness_summary_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/runtime_field_witness_summary_v01.json",
+      "sha256": "7e4db76f129776e98858336c1d1070b6b01681de7e56be32b2306e58901e56e6",
+      "size_bytes": 354
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/field_stable_certificate_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/field_stable_certificate_v01.json",
+      "sha256": "27afcc6391e4d4fd2d13709f6da37325710a19523ff9b338c8f85536f43fd53c",
+      "size_bytes": 535
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/field_certificate_envelope_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/field_certificate_envelope_v01.json",
+      "sha256": "29985424022846896c9800bf5999e58cbadc00d7ebe1566653e0d105362708d1",
+      "size_bytes": 762
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/frames.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/frames.jsonl",
+      "sha256": "229d7ec9a105998800b096a4db94d10be89fa2c01b4bead72488cde605908e43",
+      "size_bytes": 58916
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/f3_collapse_shutdown/20260509T120335Z__collapse_shutdown/actions.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/collapse_shutdown/actions.jsonl",
+      "sha256": "c3dce899bd948e08abd259488e9ff94ce871410e9da54c9c7d8a1af5da7ad996",
+      "size_bytes": 5504
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/input_stream.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/input_stream.json",
+      "sha256": "43dfa1f1e22575e65a7fb914260354e744f03648d22a2d27884aaa1b05f106ed",
+      "size_bytes": 1190
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/profile_summary.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/profile_summary.json",
+      "sha256": "06338b8d6cb2152893ac98651deada1e291eec666b9f152372539a755595749b",
+      "size_bytes": 2075
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/field_episode_witness_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/field_episode_witness_v01.json",
+      "sha256": "8afe8ffde9535522c0a77e43fdc6b1000089e9581d8683ad41cf0bd6b34e88ec",
+      "size_bytes": 698
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/runtime_field_witness_summary_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/runtime_field_witness_summary_v01.json",
+      "sha256": "7e4db76f129776e98858336c1d1070b6b01681de7e56be32b2306e58901e56e6",
+      "size_bytes": 354
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/field_stable_certificate_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/field_stable_certificate_v01.json",
+      "sha256": "27afcc6391e4d4fd2d13709f6da37325710a19523ff9b338c8f85536f43fd53c",
+      "size_bytes": 535
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/field_certificate_envelope_v01.json",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/field_certificate_envelope_v01.json",
+      "sha256": "ae34d22befd21973260f7d00d56bd1bea34ca9548de5cd07df7631d5d896621f",
+      "size_bytes": 766
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/frames.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/frames.jsonl",
+      "sha256": "3794a8eed4c0a5233a82c4f597f1a3450daf6bef9daf7d976af1cb96a69fc2f5",
+      "size_bytes": 58579
+    },
+    {
+      "source": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/f2_matched_runtime_test_v02/profile_runs/field_morph_cautionary/20260509T120335Z__recovery_after_review/actions.jsonl",
+      "path": "/Users/panagiotiskalomoirakis/Documents/ter-field-lab-alpha/outputs/review_packs_v01/f2/20260510T110136Z/profiles/recovery_after_review/actions.jsonl",
+      "sha256": "b15298def6f1f547de853c2f13ace152eb576355f1e86ef6936ec257f0294ed7",
+      "size_bytes": 5375
+    }
+  ]
+}
